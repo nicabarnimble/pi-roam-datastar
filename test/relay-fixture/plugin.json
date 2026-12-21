@@ -1,0 +1,6 @@
+{
+  "name": "test.counter-relay",
+  "version": "0.1.0",
+  "title": "Counter test relay",
+  "description": "Test-only relay for an ephemeral loopback proxy."
+}

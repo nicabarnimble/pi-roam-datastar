@@ -1,0 +1,7 @@
+{
+  "$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+  "name": "nicabar.datastar",
+  "version": "0.1.0",
+  "title": "Datastar counter",
+  "description": "An authenticated, server-rendered counter with Datastar updates."
+}

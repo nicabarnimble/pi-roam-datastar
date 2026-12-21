@@ -1,0 +1,19 @@
+{
+  "name": "pi-roam-datastar",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "files": ["*.ts", "plugin.json", "vendor/"],
+  "exports": { "./contract": "./contract.ts" },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --conditions=source --import @earendil-works/pi-roam/v1/testing/register --test --test-timeout=120000 'test/*.test.ts'"
+  },
+  "peerDependencies": { "@earendil-works/pi-roam": "^1.10.0" },
+  "devDependencies": {
+    "@types/node": "22.19.19",
+    "playwright-core": "1.61.1",
+    "typescript": "7.1.2"
+  }
+}
